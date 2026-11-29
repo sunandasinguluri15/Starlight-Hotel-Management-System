@@ -1,0 +1,17 @@
+target/
+*.class
+*.jar
+*.war
+node_modules/
+dist/
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
